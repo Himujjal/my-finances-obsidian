@@ -1,0 +1,1 @@
+Make a Wokay competitor now that AI vibe coding is here

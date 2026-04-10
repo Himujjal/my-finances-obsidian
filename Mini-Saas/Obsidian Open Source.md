@@ -1,0 +1,1 @@
+Create an Obsidian clone with the best plugins inbuilt and open source
